@@ -113,7 +113,7 @@ Use synthetic data for initial tests and remove personal information or credenti
 
 ## Get started
 
-1. Download **P1AY_2.0_BETA.zip**.
+1. Download **P1AY_2.1.zip**.
 2. Attach it to a compatible AI client with ZIP-reading and Python execution capabilities.
 3. Write **“Install P1AY”** — or **«Установи P1AY»**.
 
