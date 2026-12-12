@@ -1,4 +1,4 @@
-# P1AY 2.0 beta
+# P1AY 2.1
 ## Your Data. Rules. Decisions.
 
 Your work moves between conversations, projects, and AI agents. Your context should move with it.
